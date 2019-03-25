@@ -17,6 +17,9 @@
 ### Version 2.1.505
 * 微信AccessToken服务优化：MemoryCachedAccessToken
 
+### Version 2.1.301
+* Upgraded to .NET Core 2.1
+
 ### Initial Version
 * 封装微信API接口:被动回复用户消息，客服消息，模板消息接口，用户管理，账号管理，微信连Wi-Fi，微信扫一扫
 * 提供微信AccessToken服务：AddWeixinAccessToken，IWeixinAccessToken
